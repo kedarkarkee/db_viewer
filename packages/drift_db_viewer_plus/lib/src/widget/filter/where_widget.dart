@@ -1,6 +1,6 @@
 import 'package:db_viewer_plus/src/model/filter/where/where_clause.dart';
 import 'package:db_viewer_plus/src/style/theme_dimens.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:drift_db_viewer_plus/src/model/filter/where/blob_where_clause.dart';
 import 'package:drift_db_viewer_plus/src/model/filter/where/bool_where_clause.dart';
 import 'package:drift_db_viewer_plus/src/model/filter/where/date_where_clause.dart';

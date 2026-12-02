@@ -1,5 +1,5 @@
-import 'package:flutter/cupertino.dart';
 import 'package:db_viewer_plus/src/model/filter/where/where_clause.dart';
+import 'package:material_ui/material_ui.dart';
 
 class StringWhereClause extends WhereClause {
   StringWhereType _stringWhereType = StringWhereType.CONTAINS;

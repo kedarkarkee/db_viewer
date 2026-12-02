@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:db_viewer_plus/src/model/filter/where/where_clause.dart';
 
 class DoubleWhereClause extends WhereClause {

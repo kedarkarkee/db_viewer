@@ -1,6 +1,6 @@
 import 'package:db_viewer_plus/db_viewer.dart';
 import 'package:drift/drift.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:drift_db_viewer_plus/src/model/db/drift_db_viewer_database.dart';
 
 class DriftDbViewer extends StatefulWidget {
