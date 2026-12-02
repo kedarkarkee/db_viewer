@@ -3,7 +3,7 @@ import 'package:db_viewer_plus/src/style/theme_dimens.dart';
 import 'package:db_viewer_plus/src/style/theme_durations.dart';
 import 'package:db_viewer_plus/src/style/theme_text_styles.dart';
 import 'package:db_viewer_plus/src/widget/general/expandable_filter_item/db_viewer_list_tile.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class ExpandableFilterItem extends StatefulWidget {
   final Color backgroundColor;

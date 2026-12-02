@@ -3,7 +3,7 @@ import 'package:db_viewer_plus/src/viewmodel/table_list_viewer_viewmodel.dart';
 import 'package:db_viewer_plus/src/widget/general/styled/styled_back_button.dart';
 import 'package:db_viewer_plus/src/widget/general/table_row_item.dart';
 import 'package:db_viewer_plus/src/widget/provider/provider_widget.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class TableListScreen extends StatefulWidget {
   static const routeName = 'table-list';

@@ -11,8 +11,8 @@ import 'package:db_viewer_plus/src/widget/filter/select_query_widget.dart';
 import 'package:db_viewer_plus/src/widget/filter/select_widget.dart';
 import 'package:db_viewer_plus/src/widget/general/styled/styled_back_button.dart';
 import 'package:db_viewer_plus/src/widget/provider/provider_widget.dart';
-import 'package:flutter/material.dart';
-import 'package:flutter/material.dart' as flutter;
+import 'package:material_ui/material_ui.dart';
+import 'package:material_ui/material_ui.dart' as flutter;
 import 'package:db_viewer_plus/src/model/filter/filter_data.dart';
 import 'package:provider/provider.dart';
 

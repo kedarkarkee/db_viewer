@@ -1,7 +1,7 @@
 import 'package:db_viewer_plus/src/model/db/db.dart';
 import 'package:db_viewer_plus/src/model/filter/filter_data.dart';
 import 'package:db_viewer_plus/src/screen/table_item_detail_screen.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter/services.dart';
 
 class TableItemDetailViewerViewModel with ChangeNotifier {

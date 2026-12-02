@@ -1,6 +1,6 @@
 import 'package:db_viewer_plus/src/style/theme_dimens.dart';
 import 'package:db_viewer_plus/src/widget/filter/selectable_action.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class OrderByWidget extends StatelessWidget {
   final Map<String, bool> columns;

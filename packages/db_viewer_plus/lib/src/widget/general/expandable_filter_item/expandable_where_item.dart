@@ -1,7 +1,7 @@
 import 'package:db_viewer_plus/src/model/filter/where/where_clause.dart';
 import 'package:db_viewer_plus/src/style/theme_dimens.dart';
 import 'package:db_viewer_plus/src/widget/general/expandable_filter_item/expandable_filter_item.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class ExpandableWhereItem extends StatelessWidget {
   final List<Widget> children;

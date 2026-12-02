@@ -1,5 +1,5 @@
 import 'package:db_viewer_plus/src/style/theme_dimens.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class SelectQueryWidget extends StatelessWidget {
   final String query;

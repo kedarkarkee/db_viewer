@@ -1,7 +1,7 @@
 import 'package:db_viewer_plus/src/style/theme_colors.dart';
 import 'package:db_viewer_plus/src/style/theme_dimens.dart';
 import 'package:db_viewer_plus/src/style/theme_text_styles.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class InputLikeText extends StatelessWidget {
   final VoidCallback onClick;

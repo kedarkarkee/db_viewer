@@ -5,7 +5,7 @@ import 'package:db_viewer_plus/src/screen/table_filter_edit_query_screen.dart';
 import 'package:db_viewer_plus/src/screen/table_filter_screen.dart';
 import 'package:db_viewer_plus/src/screen/table_item_detail_screen.dart';
 import 'package:db_viewer_plus/src/screen/table_list_screen.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class DbViewerNavigator extends StatefulWidget {
   const DbViewerNavigator({Key? key}) : super(key: key);

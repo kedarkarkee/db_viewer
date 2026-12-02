@@ -1,7 +1,7 @@
 import 'package:db_viewer_plus/src/navigator/db_navigator.dart';
 import 'package:db_viewer_plus/src/style/theme_dimens.dart';
 import 'package:db_viewer_plus/src/widget/general/styled/styled_text_field.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class TableFilterEditQueryScreen extends StatefulWidget {
   static const routeName = 'edit-query';

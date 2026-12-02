@@ -1,6 +1,6 @@
 import 'package:db_viewer_plus/src/model/filter/filter_data.dart';
 import 'package:db_viewer_plus/src/model/filter/where/where_clause.dart';
-import 'package:flutter/cupertino.dart';
+import 'package:cupertino_ui/cupertino_ui.dart';
 
 abstract class DbViewerDatabase {
   static DbViewerDatabase? _instance;
