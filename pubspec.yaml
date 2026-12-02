@@ -1,0 +1,12 @@
+name: db_viewer_workspace
+publish_to: none
+
+environment:
+  sdk: ^3.5.0
+
+workspace:
+    - packages/db_viewer_plus
+    - packages/drift_db_viewer_plus
+
+dev_dependencies:
+    melos: ^8.6.0

@@ -1,0 +1,30 @@
+name: drift_db_viewer_example
+description: A new Flutter application.
+publish_to: none
+version: 1.0.0+1
+
+environment:
+  sdk: "^3.3.0"
+
+dependencies:
+  drift: ^2.16.0
+  drift_db_viewer:
+    path: ../../drift_db_viewer_plus
+  flutter:
+    sdk: flutter
+  sqlite3_flutter_libs: ^0.5.9
+  path_provider: ^2.0.11
+  path: ^1.8.1
+
+dev_dependencies:
+  build_runner: ^2.2.0
+  drift_dev: ^2.16.0
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+
+dependency_overrides:
+  db_viewer:
+    path: ../../db_viewer_plus
