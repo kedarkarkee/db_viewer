@@ -1,6 +1,6 @@
 import 'package:db_viewer_plus/db_viewer.dart';
 import 'package:flutter/material.dart';
-import 'package:drift_db_viewer/src/model/filter/where/blob_where_clause.dart';
+import 'package:drift_db_viewer_plus/src/model/filter/where/blob_where_clause.dart';
 import 'package:provider/provider.dart';
 
 class WhereBlobWidget extends StatelessWidget {

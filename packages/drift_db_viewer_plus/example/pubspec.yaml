@@ -8,7 +8,7 @@ environment:
 
 dependencies:
   drift: ^2.16.0
-  drift_db_viewer:
+  drift_db_viewer_plus:
     path: ../../drift_db_viewer_plus
   flutter:
     sdk: flutter
