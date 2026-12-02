@@ -42,7 +42,7 @@ class DbViewerNavigatorState extends State<DbViewerNavigator> {
   Widget build(BuildContext context) {
     return PopScope(
       canPop: false,
-      onPopInvoked: (didPop) async {
+      onPopInvokedWithResult: (didPop, _) {
         if (didPop) return;
         goBack();
       },

@@ -24,7 +24,7 @@ class StyledTextField extends StatelessWidget {
         filled: true,
         fillColor: theme.scaffoldBackgroundColor,
         hintStyle: theme.textTheme.bodyLarge?.copyWith(
-            color: theme.textTheme.bodyLarge?.color?.withOpacity(0.5)),
+            color: theme.textTheme.bodyLarge?.color?.withValues(alpha: 0.5)),
         hintText: hint ?? '',
       ),
       style: theme.textTheme.bodyLarge,

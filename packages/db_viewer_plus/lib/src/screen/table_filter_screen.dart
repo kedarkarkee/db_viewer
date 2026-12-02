@@ -118,7 +118,7 @@ class _TableFilterScreenState extends State<TableFilterScreen>
         contentPadding: const EdgeInsets.symmetric(
           horizontal: ThemeDimens.padding8,
         ),
-        backgroundColor: theme.dialogBackgroundColor,
+        backgroundColor: theme.dialogTheme.backgroundColor,
         title: const Text('Select column'),
         content: SizedBox(
           width: MediaQuery.of(context).size.width - ThemeDimens.padding32,

@@ -20,7 +20,7 @@ class SelectQueryWidget extends StatelessWidget {
         children: [
           Container(
             width: double.infinity,
-            color: theme.dialogBackgroundColor,
+            color: theme.dialogTheme.backgroundColor,
             padding: const EdgeInsets.all(ThemeDimens.padding16),
             child: Text(
               query,
