@@ -1,19 +1,19 @@
-import 'package:db_viewer/src/model/db/db.dart';
-import 'package:db_viewer/src/navigator/db_navigator.dart';
-import 'package:db_viewer/src/style/theme_dimens.dart';
-import 'package:db_viewer/src/style/theme_durations.dart';
-import 'package:db_viewer/src/viewmodel/filter/table_filter_viewmodel.dart';
-import 'package:db_viewer/src/widget/filter/asc_desc_widget.dart';
-import 'package:db_viewer/src/widget/filter/from_widget.dart';
-import 'package:db_viewer/src/widget/filter/limit_widget.dart';
-import 'package:db_viewer/src/widget/filter/order_by_widget.dart';
-import 'package:db_viewer/src/widget/filter/select_query_widget.dart';
-import 'package:db_viewer/src/widget/filter/select_widget.dart';
-import 'package:db_viewer/src/widget/general/styled/styled_back_button.dart';
-import 'package:db_viewer/src/widget/provider/provider_widget.dart';
+import 'package:db_viewer_plus/src/model/db/db.dart';
+import 'package:db_viewer_plus/src/navigator/db_navigator.dart';
+import 'package:db_viewer_plus/src/style/theme_dimens.dart';
+import 'package:db_viewer_plus/src/style/theme_durations.dart';
+import 'package:db_viewer_plus/src/viewmodel/filter/table_filter_viewmodel.dart';
+import 'package:db_viewer_plus/src/widget/filter/asc_desc_widget.dart';
+import 'package:db_viewer_plus/src/widget/filter/from_widget.dart';
+import 'package:db_viewer_plus/src/widget/filter/limit_widget.dart';
+import 'package:db_viewer_plus/src/widget/filter/order_by_widget.dart';
+import 'package:db_viewer_plus/src/widget/filter/select_query_widget.dart';
+import 'package:db_viewer_plus/src/widget/filter/select_widget.dart';
+import 'package:db_viewer_plus/src/widget/general/styled/styled_back_button.dart';
+import 'package:db_viewer_plus/src/widget/provider/provider_widget.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/material.dart' as flutter;
-import 'package:db_viewer/src/model/filter/filter_data.dart';
+import 'package:db_viewer_plus/src/model/filter/filter_data.dart';
 import 'package:provider/provider.dart';
 
 class TableFilterScreen extends StatefulWidget {

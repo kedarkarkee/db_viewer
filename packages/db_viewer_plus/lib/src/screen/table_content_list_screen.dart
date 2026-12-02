@@ -1,10 +1,10 @@
-import 'package:db_viewer/src/navigator/db_navigator.dart';
-import 'package:db_viewer/src/style/theme_dimens.dart';
-import 'package:db_viewer/src/viewmodel/table_content_list_viewer_viewmodel.dart';
-import 'package:db_viewer/src/widget/error_widget.dart';
-import 'package:db_viewer/src/widget/provider/provider_widget.dart';
+import 'package:db_viewer_plus/src/navigator/db_navigator.dart';
+import 'package:db_viewer_plus/src/style/theme_dimens.dart';
+import 'package:db_viewer_plus/src/viewmodel/table_content_list_viewer_viewmodel.dart';
+import 'package:db_viewer_plus/src/widget/error_widget.dart';
+import 'package:db_viewer_plus/src/widget/provider/provider_widget.dart';
 import 'package:flutter/material.dart';
-import 'package:db_viewer/src/model/filter/filter_data.dart';
+import 'package:db_viewer_plus/src/model/filter/filter_data.dart';
 import 'package:provider/provider.dart';
 
 class TableContentListScreen extends StatefulWidget {

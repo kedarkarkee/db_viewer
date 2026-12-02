@@ -6,7 +6,7 @@ import 'package:drift_db_viewer/src/model/filter/where/date_where_clause.dart';
 import 'package:drift_db_viewer/src/model/filter/where/double_where_clause.dart';
 import 'package:drift_db_viewer/src/model/filter/where/int_where_clause.dart';
 import 'package:drift_db_viewer/src/model/filter/where/string_where_clause.dart';
-import 'package:db_viewer/db_viewer.dart';
+import 'package:db_viewer_plus/db_viewer.dart';
 
 class DriftFilterData extends FilterData {
   final TableInfo<drift.Table, dynamic> _table;

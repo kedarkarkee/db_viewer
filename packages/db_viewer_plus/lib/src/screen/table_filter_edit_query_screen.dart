@@ -1,6 +1,6 @@
-import 'package:db_viewer/src/navigator/db_navigator.dart';
-import 'package:db_viewer/src/style/theme_dimens.dart';
-import 'package:db_viewer/src/widget/general/styled/styled_text_field.dart';
+import 'package:db_viewer_plus/src/navigator/db_navigator.dart';
+import 'package:db_viewer_plus/src/style/theme_dimens.dart';
+import 'package:db_viewer_plus/src/widget/general/styled/styled_text_field.dart';
 import 'package:flutter/material.dart';
 
 class TableFilterEditQueryScreen extends StatefulWidget {

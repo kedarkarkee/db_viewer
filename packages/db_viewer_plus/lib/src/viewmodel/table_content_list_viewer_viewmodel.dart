@@ -1,9 +1,9 @@
 import 'dart:async';
 
-import 'package:db_viewer/src/model/db/db.dart';
+import 'package:db_viewer_plus/src/model/db/db.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
-import 'package:db_viewer/src/model/filter/filter_data.dart';
+import 'package:db_viewer_plus/src/model/filter/filter_data.dart';
 
 class TableContentListViewerViewModel with ChangeNotifier {
   late TableViewerNavigator _navigator;

@@ -1,6 +1,6 @@
-import 'package:db_viewer/src/model/filter/where/where_clause.dart';
-import 'package:db_viewer/src/style/theme_dimens.dart';
-import 'package:db_viewer/src/widget/general/expandable_filter_item/expandable_filter_item.dart';
+import 'package:db_viewer_plus/src/model/filter/where/where_clause.dart';
+import 'package:db_viewer_plus/src/style/theme_dimens.dart';
+import 'package:db_viewer_plus/src/widget/general/expandable_filter_item/expandable_filter_item.dart';
 import 'package:flutter/material.dart';
 
 class ExpandableWhereItem extends StatelessWidget {

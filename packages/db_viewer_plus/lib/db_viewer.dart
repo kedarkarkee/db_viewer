@@ -1,4 +1,4 @@
-library db_viewer;
+library db_viewer_plus;
 
 export 'src/model/db/db.dart';
 export 'src/model/filter/filter_data.dart';

@@ -26,5 +26,5 @@ flutter:
   uses-material-design: true
 
 dependency_overrides:
-  db_viewer:
+  db_viewer_plus:
     path: ../../db_viewer_plus

@@ -1,5 +1,5 @@
-import 'package:db_viewer/src/style/theme_dimens.dart';
-import 'package:db_viewer/src/widget/filter/selectable_action.dart';
+import 'package:db_viewer_plus/src/style/theme_dimens.dart';
+import 'package:db_viewer_plus/src/widget/filter/selectable_action.dart';
 import 'package:flutter/material.dart';
 
 class LimitWidget extends StatelessWidget {

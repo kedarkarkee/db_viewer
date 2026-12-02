@@ -1,5 +1,5 @@
-import 'package:db_viewer/src/style/theme_dimens.dart';
-import 'package:db_viewer/src/style/theme_durations.dart';
+import 'package:db_viewer_plus/src/style/theme_dimens.dart';
+import 'package:db_viewer_plus/src/style/theme_durations.dart';
 import 'package:flutter/material.dart';
 
 class SelectableAction extends StatelessWidget {

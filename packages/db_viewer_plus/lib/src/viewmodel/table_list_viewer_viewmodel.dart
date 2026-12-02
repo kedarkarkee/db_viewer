@@ -1,4 +1,4 @@
-import 'package:db_viewer/db_viewer.dart';
+import 'package:db_viewer_plus/db_viewer.dart';
 import 'package:flutter/material.dart';
 
 class TableListViewerViewModel with ChangeNotifier {

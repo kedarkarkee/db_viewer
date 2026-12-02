@@ -1,5 +1,5 @@
-import 'package:db_viewer/src/model/filter/filter_data.dart';
-import 'package:db_viewer/src/model/filter/where/where_clause.dart';
+import 'package:db_viewer_plus/src/model/filter/filter_data.dart';
+import 'package:db_viewer_plus/src/model/filter/where/where_clause.dart';
 import 'package:flutter/cupertino.dart';
 
 abstract class DbViewerDatabase {

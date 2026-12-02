@@ -1,4 +1,4 @@
-import 'package:db_viewer/src/model/filter/where/where_clause.dart';
+import 'package:db_viewer_plus/src/model/filter/where/where_clause.dart';
 import 'package:flutter/widgets.dart';
 
 abstract class FilterData {

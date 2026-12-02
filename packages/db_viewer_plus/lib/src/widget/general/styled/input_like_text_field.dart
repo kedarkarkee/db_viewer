@@ -1,6 +1,6 @@
-import 'package:db_viewer/src/style/theme_colors.dart';
-import 'package:db_viewer/src/style/theme_dimens.dart';
-import 'package:db_viewer/src/style/theme_text_styles.dart';
+import 'package:db_viewer_plus/src/style/theme_colors.dart';
+import 'package:db_viewer_plus/src/style/theme_dimens.dart';
+import 'package:db_viewer_plus/src/style/theme_text_styles.dart';
 import 'package:flutter/material.dart';
 
 class InputLikeText extends StatelessWidget {

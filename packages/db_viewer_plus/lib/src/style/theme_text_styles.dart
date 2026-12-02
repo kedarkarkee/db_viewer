@@ -1,4 +1,4 @@
-import 'package:db_viewer/src/style/theme_colors.dart';
+import 'package:db_viewer_plus/src/style/theme_colors.dart';
 import 'package:flutter/material.dart';
 
 class ThemeTextStyles {

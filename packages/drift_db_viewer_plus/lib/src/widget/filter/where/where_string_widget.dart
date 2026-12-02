@@ -1,4 +1,4 @@
-import 'package:db_viewer/db_viewer.dart';
+import 'package:db_viewer_plus/db_viewer.dart';
 import 'package:flutter/material.dart';
 import 'package:drift_db_viewer/src/model/filter/where/string_where_clause.dart';
 import 'package:provider/provider.dart';

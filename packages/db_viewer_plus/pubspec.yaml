@@ -1,7 +1,7 @@
-name: db_viewer
-description: The core implementation of all db_viewer packages
-version: 1.1.0
-homepage: https://github.com/vanlooverenkoen/db_viewer/db_viewer
+name: db_viewer_plus
+description: The core implementation of all db_viewer_plus packages
+version: 1.0.0
+homepage: https://github.com/kedarkarkee/db_viewer
 resolution: workspace
 
 environment:

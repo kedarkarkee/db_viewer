@@ -9,7 +9,7 @@ environment:
   flutter: ">=3.24.0"
 
 dependencies:
-  db_viewer: ^1.1.0
+  db_viewer_plus: ^1.0.0
   drift: ">=2.0.0 <3.0.0"
   flutter:
     sdk: flutter
