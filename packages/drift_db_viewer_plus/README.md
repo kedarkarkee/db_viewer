@@ -1,22 +1,22 @@
-# drift_db_viewer
+# drift_db_viewer_plus
 
-[![pub package](https://img.shields.io/pub/v/drift_db_viewer.svg)](https://pub.dartlang.org/packages/drift_db_viewer)
+[![pub package](https://img.shields.io/pub/v/drift_db_viewer_plus.svg)](https://pub.dartlang.org/packages/drift_db_viewer_plus)
 
 This package allows us to view our database in our development app without the need of exporting your database file.
 Filtering is done at database level
 
 ## Example
 
-<img src="https://github.com/vanlooverenkoen/db_viewer/blob/master/drift_db_viewer/assets/example.gif?raw=true" alt="Example" width="300"/>
+<img src="https://github.com/kedarkarkee/db_viewer/blob/main/packages/drift_db_viewer_plus/assets/example.gif?raw=true" alt="Example" width="300"/>
 
 ## Setup
 
 ### Add dependency to pubspec
 
-[![pub package](https://img.shields.io/pub/v/drift_db_viewer.svg)](https://pub.dartlang.org/packages/drift_db_viewer)
+[![pub package](https://img.shields.io/pub/v/drift_db_viewer_plus.svg)](https://pub.dartlang.org/packages/drift_db_viewer_plus)
 ```
 dependencies:
-  drift_db_viewer: <latest-version>
+  drift_db_viewer_plus: <latest-version>
 ```
 
 ### Use it
@@ -44,4 +44,3 @@ class Todos extends Table {
   IntColumn get category => integer().nullable()();
 }
 ```
-
