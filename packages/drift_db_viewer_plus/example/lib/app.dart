@@ -20,7 +20,7 @@ class MyApp extends StatelessWidget {
           titleSmall: TextStyle(color: Colors.black),
           labelLarge: TextStyle(color: Colors.black),
         ),
-        dialogBackgroundColor: Color(0xFFD7D7D7),
+        dialogTheme: DialogThemeData(backgroundColor: Color(0xFFD7D7D7)),
         inputDecorationTheme: InputDecorationTheme(
           border:
               OutlineInputBorder(borderSide: BorderSide(color: Colors.black)),
@@ -36,7 +36,7 @@ class MyApp extends StatelessWidget {
         textButtonTheme: TextButtonThemeData(
           style: ButtonStyle(
               textStyle:
-                  MaterialStateProperty.all(TextStyle(color: Colors.white))),
+                  WidgetStateProperty.all(TextStyle(color: Colors.white))),
         ),
         cardColor: Color(0xFF2F2F2F),
         dividerColor: Colors.white12,
@@ -46,10 +46,10 @@ class MyApp extends StatelessWidget {
           titleSmall: TextStyle(color: Colors.white),
           labelLarge: TextStyle(color: Colors.white),
         ),
-        dialogBackgroundColor: Color(0xFF2F2F2F),
+        dialogTheme: DialogThemeData(backgroundColor: Color(0xFF2F2F2F)),
         inputDecorationTheme: InputDecorationTheme(
           hintStyle: TextStyle(
-            color: Colors.white.withOpacity(0.5),
+            color: Colors.white.withValues(alpha: 0.5),
             fontSize: 12,
           ),
           border:
